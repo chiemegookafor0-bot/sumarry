@@ -1,0 +1,70 @@
+body {
+    background-color: black;
+    min-width: 100%;
+}
+
+h1 {
+    background-color: green;
+    color: black;
+    font-size: xx-large;
+    font-style: initial;
+
+}
+h2{
+    color: green;
+    font-size: xx-large;
+    font-style: initial;
+}
+*{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .top{
+            display: flex;
+            flex-direction: row !important;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            flex-wrap: nowrap !important;
+            overflow-x: auto;
+        }
+        .buttom{
+            display: flex;
+            flex-direction: row !important;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            flex-wrap: nowrap !important;
+            overflow-x: auto;
+        }
+        .name{
+            max-width: 200px;
+            color: green;
+            font-size: large;
+        }
+        .pic{
+            width: 200px;
+            border-radius: 10px;
+            height: auto;
+        }
+        .buttons{
+            list-style-image: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: black;
+        }
+        .button{
+            float: left;
+        }
+        .button{
+            display: inline-block;
+            color: black;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+        .section{
+            display: none;
+        }

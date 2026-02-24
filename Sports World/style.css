@@ -1,0 +1,65 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    color: black;
+    background-color: darkgoldenrod;
+    font-weight: bolder;
+}
+
+save. {
+    color: darkgoldenrod;
+    font-size: larger;
+}
+
+h2 {
+    color: darkgoldenrod;
+}
+
+h3 {
+    color: darkgoldenrod;
+    font-size: larger;
+}
+
+p.first {
+    color: darkgoldenrod;
+    display: block;
+    font-weight: bolder;
+}
+
+p {
+    color: darkgoldenrod;
+    display: block;
+    font-weight: bolder;
+    float: left;
+}
+
+h2 {
+    color: darkgoldenrod;
+    font-size: larger;
+}
+
+.sport-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sport-card {
+    width: 1000px;
+}
+
+.sport-text {
+    max-width: 1000px;
+}
+
+.R {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.sport-image {
+    width: 150px;
+    border-radius: 10px;
+}
